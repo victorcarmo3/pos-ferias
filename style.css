@@ -1,0 +1,36 @@
+*{
+    background-color: cornflowerblue;
+}
+
+img{
+    width: 300px;
+    border-radius: 20px;
+}
+
+h1,h2,p{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma;
+    color: white;
+    border-radius: 15px;
+}
+
+ol,ul{
+     font-family: Verdana, Geneva, Tahoma;
+     color: white;
+     border-radius: 10px;
+}
+
+div{
+    background-color: blue;
+     padding: 80px;
+    width: 700px;
+    max-width: 700px;
+    margin-inline: auto;
+    margin-block: 40px;
+    border-radius: 30px;
+
+}
+
+p{
+    padding: 15px;
+}
